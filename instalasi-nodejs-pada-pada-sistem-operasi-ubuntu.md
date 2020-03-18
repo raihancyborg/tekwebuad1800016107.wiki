@@ -3,6 +3,18 @@ Node.js adalah salah satu teknologi web terpopuler saat ini. Node.js digunakan d
 
 Dalam kalimat yang lebih sederhana, Node.js merupakan perangkat lunak yang bekerja pada sisi server yang memungkinkan JavaScript untuk beroperasi tanpa aplikasinya. Node.js bersifat open source dan merupakan teknologi lintas platform sehingga dapat digunakan di berbagai aplikasi web – mulai dari situs edukasi sampai bisnis.
 
+ekosistem tentang node js
+
+![](https://www.dumetschool.com/assets/img/asset/transparent930x350.png)
+
+
+Node.js merupakan kekuatan utama pembangunan back-end (server-side) aplikasi dalam JavaScript. Keuntungan mengembangkan aplikasi dengan Node.js adalah dapat melakukan pekerjaan secara real-time. Node.js menghandle semua permintaan seperti mengunduh tools, menjalankan server dapat melalui Command Line Interface, sehingga sangat menghemat sumber daya untuk skalabilitas besar.
+
+Framework yang paling terkenal untuk back-end development, yakni:
+1. express
+2. socket.io
+3. forever
+
 cara penginstalan dengan sistem operasi linux ubuntu
 
 1.Unduh NVM dengan menggunakan wget. Jika tidak ada wget, jalankan command berikut ini:
