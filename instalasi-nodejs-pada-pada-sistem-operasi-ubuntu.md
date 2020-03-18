@@ -31,6 +31,9 @@ cara penginstalan dengan sistem operasi linux ubuntu
   node -v
   maka akan keluar gambar:
 
+![](https://www.hostinger.co.id/tutorial/wp-content/uploads/sites/11/2019/08/melihat-versi-nodejs.jpg)
+
+
 6.Jika ingin uninstall Node.js lalu menginstalnya kembali dengan metode ini, deaktivasikan Node.js terlebih dulu.
 
    nvm deactivate
@@ -38,3 +41,6 @@ cara penginstalan dengan sistem operasi linux ubuntu
 
 
 nvm uninstall v10.15.1  
+maka akan seperti ini:
+![](https://www.hostinger.co.id/tutorial/wp-content/uploads/sites/11/2019/08/uninstall-node-js.jpg)
+
