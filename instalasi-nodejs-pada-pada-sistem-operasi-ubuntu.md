@@ -14,6 +14,9 @@ cara penginstalan dengan sistem operasi linux ubuntu
 3.Sekarang  sudah bisa menggunakan NVM untuk menampilkan semua versi Node.js yang dapat diinstal.
   nvm ls-remote
   maka akan keluar gambar :
+![](https://www.hostinger.co.id/tutorial/wp-content/uploads/sites/11/2019/08/menunjukkan-versi-nodejs-yang-tersedia.jpg)
+
+
   
 4.Pilih versi Node.js yang inginkan.Untuk stabilitas dan layanan support, kami merekomendasikan versi 10.15.1. 
   Untuk menggunakan versi tersebut, jalankan command:
