@@ -8,9 +8,11 @@ cara penginstalan dengan sistem operasi linux ubuntu
   _**sudo apt install wget**_
   Lalu, jalankan command berikut:
    wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.34.0/install.sh | bash
+
 2.Langkah selanjutnya adalah memberi akses NVM agar dapat digunakan melalui bash profile user. Jalankan command 
   berikut:
   source ~/.profile
+
 3.Sekarang  sudah bisa menggunakan NVM untuk menampilkan semua versi Node.js yang dapat diinstal.
   nvm ls-remote
   maka akan keluar gambar :
@@ -18,14 +20,17 @@ cara penginstalan dengan sistem operasi linux ubuntu
 
 
   
+
 4.Pilih versi Node.js yang inginkan.Untuk stabilitas dan layanan support, kami merekomendasikan versi 10.15.1. 
   Untuk menggunakan versi tersebut, jalankan command:
 
   nvm install 10.15.1
+
 5.disini bisa melihat apakah prosesnya berhasil dengan melihat versi Node.js. Untuk melihatnya, jalankan command:
 
   node -v
   maka akan keluar gambar:
+
 6.Jika ingin uninstall Node.js lalu menginstalnya kembali dengan metode ini, deaktivasikan Node.js terlebih dulu.
 
    nvm deactivate
