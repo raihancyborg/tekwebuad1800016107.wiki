@@ -1,0 +1,32 @@
+sedikit tentang  nodejs
+Node.js adalah salah satu teknologi web terpopuler saat ini. Node.js digunakan developer untuk meningkatkan fungsionalitas dari aplikasi web. Beberapa perusahan besar bahkan menggunakan teknologi satu ini. Anda bisa bayangkan betapa bagusnya potensi Node.js ini.
+
+Dalam kalimat yang lebih sederhana, Node.js merupakan perangkat lunak yang bekerja pada sisi server yang memungkinkan JavaScript untuk beroperasi tanpa aplikasinya. Node.js bersifat open source dan merupakan teknologi lintas platform sehingga dapat digunakan di berbagai aplikasi web – mulai dari situs edukasi sampai bisnis.
+
+cara penginstalan dengan sistem operasi linux ubuntu
+1.Unduh NVM dengan menggunakan wget. Jika tidak ada wget, jalankan command berikut ini:
+  _**sudo apt install wget**_
+  Lalu, jalankan command berikut:
+   wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.34.0/install.sh | bash
+2.Langkah selanjutnya adalah memberi akses NVM agar dapat digunakan melalui bash profile user. Jalankan command 
+  berikut:
+  source ~/.profile
+3.Sekarang  sudah bisa menggunakan NVM untuk menampilkan semua versi Node.js yang dapat diinstal.
+  nvm ls-remote
+  maka akan keluar gambar :
+  
+4.Pilih versi Node.js yang inginkan.Untuk stabilitas dan layanan support, kami merekomendasikan versi 10.15.1. 
+  Untuk menggunakan versi tersebut, jalankan command:
+
+  nvm install 10.15.1
+5.disini bisa melihat apakah prosesnya berhasil dengan melihat versi Node.js. Untuk melihatnya, jalankan command:
+
+  node -v
+  maka akan keluar gambar:
+6.Jika ingin uninstall Node.js lalu menginstalnya kembali dengan metode ini, deaktivasikan Node.js terlebih dulu.
+
+   nvm deactivate
+   Lalu, unistall Node.js.
+
+
+nvm uninstall v10.15.1  
